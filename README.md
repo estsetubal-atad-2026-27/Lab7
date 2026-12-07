@@ -16,9 +16,8 @@
 Na matemática, uma fração representa um número racional, que pode ser expresso como o quociente de dois números inteiros, desde que o denominador seja diferente de zero.
 
 Por exemplo:
-$$
-\frac{1}{2}=\frac{2}{4}=\frac{3}{6}
-$$
+
+$$\frac{1}{2}=\frac{2}{4}=\frac{3}{6}$$
 
 Embora estas expressões sejam diferentes, representam exatamente o mesmo valor.
 
